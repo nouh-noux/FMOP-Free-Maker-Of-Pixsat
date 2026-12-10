@@ -1,0 +1,133 @@
+PIXSAT MAKE LICENSE (PFM)
+Version 1.5 — December 2026
+Path / Framework: FMOP (Free-Maker Of Pixsat)
+Motto: Make, build, no hype.
+
+Copyright (c) [Year] [Original Creator Name / Organization]. All Rights Reserved.
+License Framework Created by Pixsat (Nouh Zidani).
+
+PREAMBLE & THE FMOP / "MAKE" FRAMEWORK:
+The Pixsat Make License ("PFM") operates under the FMOP (Free-Maker Of
+Pixsat) licensing path rather than relying on external definitions of "Free
+Software" or "Open Source". Guided by "Make, build, no hype", PFM is a
+dual-path creator-centric framework that empowers Original Creators to define
+clear, reasonable project-specific rules while giving Users, developers, and
+commercial buyers practical, transparent rights for open collaboration or
+commercial closed-source buyouts.
+
+===========================================================================
+SECTION 1: OPEN USE, MODIFICATION & CREATOR RULES (FREE TIER)
+===========================================================================
+1. Freedom to Use, Modify & Build (No Circumvention):
+   Users are granted free permission to view, use, modify, and build new
+   derivative projects from the Software's source code under the FMOP path,
+   PROVIDED THAT:
+   (a) Any distributed, bundled, wrapped, or network-accessible (including
+       hosted service or SaaS) derivative work that incorporates or relies
+       substantially on the Software remains source-available under this PFM
+       License with its full corresponding source code made available; and
+   (b) Clear attribution and the original copyright notice of the Original
+       Creator are preserved in the source code and documentation.
+
+2. Anti-Impersonation & Clear Unofficial Notice (Free Tier):
+   Users and modifiers in the Free Tier are strictly prohibited from claiming,
+   implying, or presenting their derivative work as an "official" release, or
+   as endorsed, maintained, or created by the Original Creator. Reference to
+   the Original Software's name is permitted for factual attribution, PROVIDED
+   THAT a clear, simple notice (e.g., "Unofficial / Community Edition based on
+   [Original Software]") is placed in the main README and the application's
+   "About" or public listing page.
+
+3. Creator's "Make" Clause, Organizing Body & Non-Retroactive Stability:
+   Under the "Make" principle, the Original Creator may define additional
+   project-specific rules, governing law/jurisdiction, or specify the
+   organizing body/framework reference for the project (for example, FMOP or
+   an designated organization/entity in a PROJECT_RULES.md or NOTICE file).
+   Such rules are valid and binding PROVIDED THAT they are:
+   (a) Clearly written, specific, and publicly accessible alongside the
+       Software;
+   (b) Reasonable, fair, and non-arbitrary (no hidden fees outside Section 2
+       or deceptive traps); and
+   (c) Non-retroactive: any future changes to project-specific rules apply
+       only to new versions released after the change, protecting existing
+       Users and developers relying on earlier versions.
+
+===========================================================================
+SECTION 2: CLOSED-SOURCE & COMMERCIAL BUYOUT (PAID TIER)
+===========================================================================
+1. Creator's Choice of Buyout Scope (Full, Partial, or Both):
+   At the sole discretion of the Original Creator (as specified in
+   PROJECT_RULES.md, a repository notice, or a direct commercial offer),
+   commercial closed-source rights may be offered as:
+   (a) A Full Buyout (covering the entire Software or derivative work);
+   (b) A Partial / Modular Buyout (covering only specifically identified
+       files, modules, or components); or
+   (c) Both options, subject to the Original Creator's written approval.
+
+2. Paid Right to Close Source Code:
+   Any User, developer, company, or organization wishing to make their
+   modified version, derivative software, or selected component CLOSED-SOURCE
+   (proprietary), or distribute/deploy it without complying with Section 1(a),
+   MUST first purchase the applicable Commercial Buyout Right directly from
+   the Original Creator through a signed written agreement.
+
+3. Buyer's Commercial Freedom & Clean Creator Attribution:
+   Once the agreed buyout fee is paid and a written agreement is executed with
+   the Original Creator, the buyer may close the source code, commercialize
+   the licensed scope (full or partial), and present their product under their
+   own distinct brand/name as their own commercial release, PROVIDED THAT:
+   (a) Non-Imitation & No False Official Claim: The buyer does not copy the
+       Original Software's identity/presentation to deceive consumers, and does
+       not claim their product is the Original Creator's official release;
+   (b) Clean Original Creator Credit: The buyer includes a clear, truthful
+       credit in the product's legal/license notices stating that the
+       underlying licensed code/foundation was created by the Original Creator
+       and licensed under PFM within the FMOP framework (without needing an
+       "unofficial/fan-made" label);
+   (c) Retained Creator Rights: Unless explicitly agreed otherwise in a
+       separate exclusive IP transfer contract, the Original Creator retains
+       ownership of the original core Software and the right to continue
+       developing or licensing it to others; and
+   (d) Unpurchased Portions: Any excluded or unpurchased parts remain strictly
+       governed by their original terms under this License.
+
+===========================================================================
+SECTION 3: UNIVERSAL PROTECTIONS, TERMINATION & LIABILITY
+===========================================================================
+1. Original Creator's Ownership & Patent Peace:
+   The Original Creator retains ownership of the copyright and intellectual
+   property rights in the original core Software. Contributors who distribute
+   modifications grant a royalty-free patent license for their contributions,
+   and no User or modifier may use patent claims derived from this Software to
+   restrict the Original Creator or other Users.
+
+2. Termination & Remedies for Violators:
+   Any intentional or uncured breach of this License—including unauthorized
+   closed-source distribution, SaaS circumvention without a buyout, deceptive
+   impersonation, missing required attribution, or breach of valid Section 1.3
+   rules—results in the TERMINATION of all rights granted under this License.
+   Upon termination, the violating party must cease use and distribution,
+   destroy all copies under its control, and remains subject to takedown
+   notices, damages, and legal enforcement under applicable copyright,
+   trademark, and unfair competition laws.
+
+3. Disclaimer of Warranty, Liability & Indemnification:
+   THE SOFTWARE IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, OR NON-INFRINGEMENT. TO THE MAXIMUM
+   EXTENT PERMITTED BY APPLICABLE LAW, THE ORIGINAL CREATOR SHALL NOT BE
+   LIABLE FOR ANY SYSTEM CRASH, HARDWARE DAMAGE, DATA LOSS, OR ANY DIRECT,
+   INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES ARISING
+   OUT OF OR RELATED TO THE USE OR INABILITY TO USE THE SOFTWARE. USE OF THIS
+   SOFTWARE IS 100% AT THE USER'S OWN RISK. Furthermore, any party that
+   distributes or commercially deploys a derivative work agrees to indemnify
+   and hold harmless the Original Creator from third-party claims or damages
+   arising from their own modifications or distribution.
+
+===========================================================================
+LICENSE TEXT PERMISSION & COMMERCIAL INQUIRIES:
+- Verbatim copies of this PFM License document may be freely copied, shared,
+  and used by any creator to license their own software projects under the
+  FMOP framework, provided the text of this License is not altered.
+- For commercial buyouts or licensing inquiries, refer to the official
+  contact details provided by the Original Creator in the project repository.
